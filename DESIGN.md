@@ -1,0 +1,2 @@
+# Popeye Grapple
+Original 3D rope-swing rescue adventure, using a civilian safety rope on overhead anchor rings, natural pendulum momentum, steer, release, reattach and reel. Traverse 30 suspended routes across six different scenery themes, reach the rescue landing platform, collect tethered cargo markers, avoid rotating hazards and deep water, checkpoint continues, wardrobe, stars, and rewards. Shared original sailor model, original structures and scenery.
